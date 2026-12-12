@@ -8,7 +8,8 @@ Solo developer, visual artist, and dark-electronic / trip-hop musician.
 * **[SIX7](https://github.com/TheAstrocreeper/SIX7)** — Custom Chrome extension.
 
 ### Visual Art
-* **Astro Was Here (AWH)** — A cataloged series of visual interventions where the hyper-realistic Astro character infiltrates and adapts iconic contemporary and lowbrow art styles.
+* **[Astro Was Here (AWH)](https://www.deviantart.com/astro-creeper)** — A cataloged series of visual interventions where the hyper-realistic Astro character infiltrates and adapts iconic contemporary and lowbrow art styles. *(Also on [Instagram](https://www.instagram.com/theastrocreeper/))*
 
 ### Music
-* **TheAstrocreeper** — Dark electronic, slow-burn trip-hop, and vocal tracks, including *"Linger"* (*Sic Itur Ad Astra*) and *"Pure Noise."*
+* **[TheAstrocreeper](https://www.youtube.com/@TheAstrocreeper)** — Dark electronic, slow-burn trip-hop, and vocal tracks, including **[Linger](https://www.youtube.com/watch?v=xwCIVvL4SG4)** and **[Pure Noise](https://www.youtube.com/watch?v=-6-jauOPLt8)**.
+
